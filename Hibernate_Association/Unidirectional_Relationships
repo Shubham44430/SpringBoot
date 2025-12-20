@@ -1,0 +1,5 @@
+
+
+One to One -> person and passport
+one to many -> department and employee
+many to many -> Certification and student
