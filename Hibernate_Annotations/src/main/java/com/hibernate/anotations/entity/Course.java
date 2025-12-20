@@ -1,5 +1,6 @@
 
 
+
 // Using JPA Annotations
 package com.hibernate.anotations.entity;
 
